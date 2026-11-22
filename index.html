@@ -1,0 +1,185 @@
+
+<!doctype html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description" content="AyahBloom - اقرأ القرآن واستمع وتدبر واحفظ">
+    <title>AyahBloom | Quran learning</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="app.js"></script>
+</head>
+
+<body>
+
+<div data-app-nav data-active="home"></div>
+
+<header class="hero">
+    <div class="container">
+        <div class="eyebrow">READ · LISTEN · REFLECT · MEMORIZE</div>
+
+        <h1>Ayah<span>Bloom</span></h1>
+
+        <p class="hero-quote" data-i18n="quote">
+            Every Ayah carries a light. Discover yours.
+        </p>
+
+        <p data-i18n="subtitle">
+            اقرأ القرآن، استمع إلى التلاوة، وتعلّم مع أدوات تساعدك على التدبر والحفظ.
+        </p>
+
+        <div class="hero-actions">
+            <a class="btn btn-primary" href="quran.html" data-i18n="start">
+                ابدأ القراءة
+            </a>
+
+            <a class="btn btn-secondary" href="#features" data-i18n="explore">
+                استكشف الأقسام
+            </a>
+        </div>
+    </div>
+</header>
+
+<section class="section" id="features">
+    <div class="container">
+
+        <div class="section-heading">
+            <div>
+                <h2 data-i18n="features">مساحة متكاملة للقرآن الكريم</h2>
+                <p data-i18n="featuresText">
+                    أدوات بسيطة تجمع القراءة والاستماع والتفسير والمراجعة في مكان واحد.
+                </p>
+            </div>
+        </div>
+
+        <div class="grid">
+
+            <!-- Quran -->
+            <a class="feature-card" href="quran.html">
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M3 5.5A2.5 2.5 0 0 1 5.5 3H12v17H5.5A2.5 2.5 0 0 0 3 22V5.5Z"/>
+                        <path d="M21 5.5A2.5 2.5 0 0 0 18.5 3H12v17h6.5A2.5 2.5 0 0 1 21 22V5.5Z"/>
+                        <path d="M6 7h3M6 10h3M15 7h3M15 10h3"/>
+                    </svg>
+                </div>
+
+                <h3 data-i18n="quran">القرآن الكريم</h3>
+
+                <p data-i18n="readDesc">
+                    اقرأ السور مع ترجمة بلغتك واستمع إلى القرّاء.
+                </p>
+            </a>
+
+            <!-- Memorization -->
+            <a class="feature-card" href="hifz.html">
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M9 3.5a3.5 3.5 0 0 0-3.4 4.3A3.5 3.5 0 0 0 4 14a3.5 3.5 0 0 0 3 5.5H9"/>
+                        <path d="M15 3.5a3.5 3.5 0 0 1 3.4 4.3A3.5 3.5 0 0 1 20 14a3.5 3.5 0 0 1-3 5.5H15"/>
+                        <path d="M9 3.5a3 3 0 0 1 6 0V21a3 3 0 0 1-6 0V3.5Z"/>
+                        <path d="M9 8H7M15 8h2M9 13H7M15 13h2M9 18h2M13 18h2"/>
+                    </svg>
+                </div>
+
+                <h3 data-i18n="hifz">الحفظ والمراجعة</h3>
+
+                <p data-i18n="hifzDesc">
+                    أخفِ الكلمات أو الآيات واختبر استرجاعك.
+                </p>
+            </a>
+
+            <!-- Tafsir -->
+            <a class="feature-card" href="tafsir.html">
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H20v17H6.5A2.5 2.5 0 0 0 4 21.5v-17Z"/>
+                        <path d="M4 5v16.5M8 6h8M8 10h8M8 14h5"/>
+                    </svg>
+                </div>
+
+                <h3 data-i18n="tafsir">التفسير</h3>
+
+                <p data-i18n="tafsirDesc">
+                    اختر تفسيراً متاحاً من مصادر API.
+                </p>
+            </a>
+
+            <!-- Hadith -->
+            <a class="feature-card" href="ahadith.html">
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M6 3h10l3 3v15H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z"/>
+                        <path d="M16 3v4h3M8 10h8M8 13h8M8 16h5"/>
+                        <path d="M8 1v2M12 1v2"/>
+                    </svg>
+                </div>
+
+                <h3 data-i18n="hadith">الأحاديث</h3>
+
+                <p data-i18n="hadithDesc">
+                    تعرّف إلى أحاديث مختارة مع المراجع.
+                </p>
+            </a>
+
+            <!-- Fiqh -->
+            <a class="feature-card" href="ahkam.html">
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M12 3v17M7 21h10M9 7h6"/>
+                        <path d="m5 7-3 7h6L5 7ZM19 7l-3 7h6l-3-7Z"/>
+                        <path d="M2 14a3 3 0 0 0 6 0M16 14a3 3 0 0 0 6 0"/>
+                        <path d="M12 3l-2 2h4l-2-2Z"/>
+                    </svg>
+                </div>
+
+                <h3 data-i18n="fiqh">الموضوعات الفقهية</h3>
+
+                <p data-i18n="fiqhDesc">
+                    استكشف موضوعات فقهية تمهيدية وأدلتها.
+                </p>
+            </a>
+
+            <!-- Quranic Stories -->
+            <a class="feature-card" href="stories.html">
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M3 5.5A2.5 2.5 0 0 1 5.5 3H12v17H5.5A2.5 2.5 0 0 0 3 22V5.5Z"/>
+                        <path d="M21 5.5A2.5 2.5 0 0 0 18.5 3H12v17h6.5A2.5 2.5 0 0 1 21 22V5.5Z"/>
+                        <path d="M6 7h3M15 7h3M6 10h3M15 10h3"/>
+                    </svg>
+                </div>
+
+                <h3 data-i18n="stories">قصص القرآن</h3>
+
+                <p data-i18n="storiesDesc">
+                    تعرّف إلى القصص الواردة في القرآن مع مواضع الآيات.
+                </p>
+            </a>
+
+            <!-- Quran Themes -->
+            <a class="feature-card" href="topic.html">
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="m12 2 1.8 6.2L20 10l-6.2 1.8L12 18l-1.8-6.2L4 10l6.2-1.8L12 2Z"/>
+                        <path d="m19 15 .9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9L19 15Z"/>
+                        <path d="m5 2 .7 1.8L7.5 4.5l-1.8.7L5 7l-.7-1.8-1.8-.7 1.8-.7L5 2Z"/>
+                    </svg>
+                </div>
+
+                <h3 data-i18n="topics">التدبر الموضوعي</h3>
+
+                <p data-i18n="topicsDesc">
+                    اربط الآيات بموضوعات إيمانية وحياتية.
+                </p>
+            </a>
+
+        </div>
+    </div>
+</section>
+
+<div data-app-footer></div>
+
+</body>
+</html>

@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: ayahbloom
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
