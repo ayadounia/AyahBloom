@@ -191,38 +191,52 @@ function applyLanguage(){
  });
 }
 
-function nav(active=''){
- const links=[
-  ['index.html','home'],
-  ['quran.html','quran'],
-  ['hifz.html','hifz'],
-  ['tafsir.html','tafsir'],
-  ['ahadith.html','hadith'],
-  ['ahkam.html','fiqh'],
-  ['topic.html','topics'],
-  ['stories.html','stories']
- ];
+function nav(active='') {
+    const links = [
+        ['index.html', 'home'],
+        ['quran.html', 'quran'],
+        ['hifz.html', 'hifz'],
+        ['tafsir.html', 'tafsir'],
+        ['ahadith.html', 'hadith'],
+        ['ahkam.html', 'fiqh'],
+        ['topic.html', 'topics'],
+        ['stories.html', 'stories']
+    ];
 
- return `<nav class="navbar">
-  <div class="container nav-container">
-   <a class="nav-logo" href="index.html">Ayah<span>Bloom</span></a>
-   <ul class="nav-links">
-    ${links.map(([href,k])=>`
-     <li>
-      <a href="${href}" class="${active===k?'active':''}" data-i18n="${k}">
-       ${tr(k)}
-      </a>
-     </li>
-    `).join('')}
-   </ul>
-   <div class="lang-switch" aria-label="Language">
-    <button data-lang="ar" onclick="setLang('ar')">ع</button>
-    <button data-lang="fr" onclick="setLang('fr')">FR</button>
-    <button data-lang="en" onclick="setLang('en')">EN</button>
-   </div>
-  </div>
- </nav>`;
+    // Homepage: show only language buttons
+    if (active === 'home') {
+        return `
+            <nav class="navbar home-navbar">
+                <div class="container nav-container home-nav-container">
+                    <div class="lang-switch" aria-label="Language">
+                        <button data-lang="ar" onclick="setLang('ar')">ع</button>
+                        <button data-lang="fr" onclick="setLang('fr')">FR</button>
+                        <button data-lang="en" onclick="setLang('en')">EN</button>
+                    </div>
+                </div>
+            </nav>
+        `;
+    }
+
+    // Other pages: show logo and navigation, without languages
+    return `
+        <nav class="navbar">
+            <div class="container nav-container">
+                <a class="nav-logo" href="index.html">Ayah<span>Bloom</span></a>
+                <ul class="nav-links">
+                    ${links.map(([href, k]) => `
+                        <li>
+                            <a href="${href}" class="${active === k ? 'active' : ''}" data-i18n="${k}">
+                                ${tr(k)}
+                            </a>
+                        </li>
+                    `).join('')}
+                </ul>
+            </div>
+        </nav>
+    `;
 }
+
 
 async function api(path){
  const r=await fetch(`${API}${path}`);
