@@ -1023,3 +1023,13 @@ body {
         margin-top: 10px;
     }
 }
+
+/* Homepage: position language buttons on the right */
+.home-nav-container {
+    justify-content: flex-end;
+}
+
+.home-navbar .lang-switch {
+    margin-left: auto;
+    margin-right: 0;
+}
