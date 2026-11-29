@@ -21,8 +21,7 @@ async function loadStory(){
     const [from,toRaw]=span.split('-');
     const to=toRaw||from;
     try{
-      // Use the same combined-editions endpoint as the working Quran reader.
-      // The API returns Arabic and translation together in a two-item array.
+     
       const editions=await api(`/surah/${Number(sn)}/editions/quran-uthmani,${encodeURIComponent(translationEdition())}`);
       const arabic=editions[0];
       const translated=editions[1];
