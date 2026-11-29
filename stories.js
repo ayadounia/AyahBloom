@@ -11,7 +11,7 @@ function storyIntro(s) {
     return s[lang() === 'ar' ? 7 : lang() === 'fr' ? 6 : 5];
 }
 
-// Golden open-book icon
+
 const storyBookIcon = `
 <svg
     xmlns="http://www.w3.org/2000/svg"
