@@ -203,7 +203,7 @@ function nav(active='') {
         ['stories.html', 'stories']
     ];
 
-    // Homepage: show only language buttons
+    
     if (active === 'home') {
         return `
             <nav class="navbar home-navbar">
@@ -218,7 +218,7 @@ function nav(active='') {
         `;
     }
 
-    // Other pages: show logo and navigation, without languages
+   
     return `
         <nav class="navbar">
             <div class="container nav-container">
